@@ -4,9 +4,9 @@ go 1.27.4
 
 require (
 	github.com/google/go-containerregistry v0.22.1
-	github.com/pb33f/libopenapi v0.45.2
+	github.com/pb33f/libopenapi v0.45.4
 	github.com/pb33f/libopenapi-validator v0.16.5
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 )
 
 require (
